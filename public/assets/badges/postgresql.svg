@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="22" role="img" aria-label="PostgreSQL: Cloud">
+  <clipPath id="r"><rect width="138" height="22" rx="4" fill="#fff"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="86" height="22" fill="#18181B"/>
+    <rect x="86" width="52" height="22" fill="#047857"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600">
+    <text x="43" y="15">PostgreSQL</text>
+    <text x="112" y="15">Cloud</text>
+  </g>
+</svg>

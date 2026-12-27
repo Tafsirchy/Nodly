@@ -19,13 +19,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Next.js-16.5-09090B?style=flat-square&logo=nextdotjs" alt="Next.js 16" />
-  <img src="https://img.shields.io/badge/React-19.3-09090B?style=flat-square&logo=react" alt="React 19" />
-  <img src="https://img.shields.io/badge/TypeScript-5.8-0F766E?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-v4-0F766E?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS v4" />
-  <img src="https://img.shields.io/badge/Prisma-6.19-18181B?style=flat-square&logo=prisma" alt="Prisma 6" />
-  <img src="https://img.shields.io/badge/PostgreSQL-Cloud_Ready-18181B?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Auth-BetterAuth-047857?style=flat-square" alt="BetterAuth" />
+  <img src="./public/assets/badges/nextjs.svg" alt="Next.js 16.5" />
+  <img src="./public/assets/badges/react.svg" alt="React 19.3" />
+  <img src="./public/assets/badges/typescript.svg" alt="TypeScript 5.8" />
+  <img src="./public/assets/badges/tailwind.svg" alt="Tailwind CSS v4" />
+  <img src="./public/assets/badges/prisma.svg" alt="Prisma 6.19" />
+  <img src="./public/assets/badges/postgresql.svg" alt="PostgreSQL Cloud" />
+  <img src="./public/assets/badges/betterauth.svg" alt="BetterAuth RBAC" />
 </p>
 
 ---

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 720" width="460" height="720">
+  <rect width="460" height="720" rx="24" fill="#FAFAFA"/>
+  <rect width="460" height="128" rx="24" fill="#E2136E"/>
+  <rect y="96" width="460" height="32" fill="#E2136E"/>
+  <text x="230" y="64" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">bKash Payment Confirmed</text>
+  <text x="230" y="96" font-family="Inter, sans-serif" font-size="13" fill="#FCE7F3" text-anchor="middle">Merchant Payment Receipt</text>
+  <rect x="28" y="156" width="404" height="510" rx="16" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <circle cx="230" cy="214" r="28" fill="#ECFDF5"/>
+  <text x="230" y="223" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#047857" text-anchor="middle">✓</text>
+  <text x="230" y="268" font-family="Inter, sans-serif" font-size="14" fill="#52525B" text-anchor="middle">Amount Paid</text>
+  <text x="230" y="308" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#09090B" text-anchor="middle">৳85,000.00</text>
+  <line x1="52" y1="340" x2="408" y2="340" stroke="#E4E4E7"/>
+  <text x="56" y="382" font-family="Inter, sans-serif" font-size="13" fill="#52525B">Merchant</text>
+  <text x="404" y="382" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#09090B" text-anchor="end">Studio Kotha Digital</text>
+  <text x="56" y="422" font-family="Inter, sans-serif" font-size="13" fill="#52525B">Account</text>
+  <text x="404" y="422" font-family="monospace" font-size="13" fill="#09090B" text-anchor="end">01711-009482</text>
+  <text x="56" y="462" font-family="Inter, sans-serif" font-size="13" fill="#52525B">Transaction ID</text>
+  <text x="404" y="462" font-family="monospace" font-size="14" font-weight="700" fill="#E2136E" text-anchor="end">BKH94K28XM</text>
+  <text x="56" y="502" font-family="Inter, sans-serif" font-size="13" fill="#52525B">Reference</text>
+  <text x="404" y="502" font-family="monospace" font-size="13" fill="#09090B" text-anchor="end">INV-2026-002</text>
+  <text x="56" y="542" font-family="Inter, sans-serif" font-size="13" fill="#52525B">Timestamp</text>
+  <text x="404" y="542" font-family="Inter, sans-serif" font-size="13" fill="#09090B" text-anchor="end">Dec 26, 2026 • 4:18 PM</text>
+  <rect x="56" y="582" width="348" height="48" rx="10" fill="#F4F4F5"/>
+  <text x="230" y="611" font-family="Inter, sans-serif" font-size="12" fill="#52525B" text-anchor="middle">Submitted via Nodly Client Portal</text>
+</svg>

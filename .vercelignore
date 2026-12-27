@@ -1,0 +1,11 @@
+node_modules
+.next
+.local-storage
+.prisma
+.env
+.env.local
+.env.*.local
+public/assets/Logo.png
+public/assets/Favicon.png
+nodly-ai-implementation-blueprint.md
+*.log

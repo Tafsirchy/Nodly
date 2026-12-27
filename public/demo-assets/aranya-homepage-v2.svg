@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <defs>
+    <linearGradient id="hero2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2A26"/>
+      <stop offset="100%" stop-color="#134E4A"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F2A26" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="760" fill="#FAFAFA"/>
+  <!-- Editorial Top Nav V2 (Minimal) -->
+  <rect width="1200" height="72" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <circle cx="64" cy="36" r="10" fill="#0F766E"/>
+  <text x="84" y="42" font-family="Inter, sans-serif" font-size="18" font-weight="700" fill="#09090B" letter-spacing="3">ARANYA</text>
+  <text x="455" y="41" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#52525B">Formulations</text>
+  <text x="575" y="41" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#52525B">Botanical Index</text>
+  <text x="705" y="41" font-family="Inter, sans-serif" font-size="13" font-weight="500" fill="#52525B">Dhaka Atelier</text>
+  <rect x="1028" y="19" width="116" height="34" rx="17" fill="#18181B"/>
+  <text x="1086" y="40" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">Cart (2)</text>
+  <!-- Editorial Split Hero V2 -->
+  <rect x="48" y="102" width="1104" height="392" rx="16" fill="url(#hero2)"/>
+  <rect x="48" y="102" width="1104" height="392" rx="16" fill="url(#glow2)"/>
+  <rect x="96" y="148" width="218" height="28" rx="14" fill="#FFFFFF" fill-opacity="0.1" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <text x="205" y="166" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#99F6E4" text-anchor="middle" letter-spacing="1.5">MONSOON EDIT • 2026</text>
+  <text x="96" y="232" font-family="Georgia, serif" font-size="52" fill="#FFFFFF">Quiet Botanicals</text>
+  <text x="96" y="290" font-family="Georgia, serif" font-size="52" fill="#CCFBF1">for Tropical Skin.</text>
+  <text x="96" y="338" font-family="Inter, sans-serif" font-size="16" fill="#D1FAE5" opacity="0.88">Weightless cold-pressed vetiver &amp; wild Sundarban honey.</text>
+  <text x="96" y="362" font-family="Inter, sans-serif" font-size="16" fill="#D1FAE5" opacity="0.88">Dermatologist-tested for Dhaka humidity.</text>
+  <rect x="96" y="396" width="196" height="48" rx="24" fill="#FFFFFF"/>
+  <text x="194" y="425" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#09090B" text-anchor="middle">Shop the Ritual →</text>
+  <text x="322" y="425" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#CCFBF1">Read Clinical Notes</text>
+  <!-- Sculptural Bottle V2 -->
+  <rect x="740" y="138" width="364" height="320" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <ellipse cx="922" cy="402" rx="76" ry="12" fill="#041513" opacity="0.6"/>
+  <rect x="866" y="196" width="112" height="202" rx="22" fill="#0A1F1C" stroke="#2DD4BF" stroke-opacity="0.35"/>
+  <rect x="892" y="162" width="60" height="34" rx="6" fill="#18181B"/>
+  <rect x="880" y="250" width="84" height="104" rx="6" fill="#FAFAFA"/>
+  <text x="922" y="282" font-family="Inter, sans-serif" font-size="11" font-weight="700" fill="#09090B" text-anchor="middle" letter-spacing="2">ARANYA</text>
+  <line x1="896" y1="294" x2="948" y2="294" stroke="#0F766E" stroke-width="1.5"/>
+  <text x="922" y="314" font-family="Inter, sans-serif" font-size="8" font-weight="600" fill="#0F766E" text-anchor="middle">NO. 04 VETIVER</text>
+  <text x="922" y="330" font-family="Inter, sans-serif" font-size="8" fill="#52525B" text-anchor="middle">30 ML • COLD PRESSED</text>
+  <!-- Refined Product Cards V2 -->
+  <text x="48" y="536" font-family="Inter, sans-serif" font-size="12" font-weight="600" fill="#0F766E" letter-spacing="1.6">CURATED ESSENTIALS</text>
+  <text x="48" y="562" font-family="Georgia, serif" font-size="24" fill="#09090B">Signature Formulations</text>
+  <rect x="48" y="582" width="350" height="142" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="66" y="600" width="96" height="106" rx="8" fill="#F0FDFA"/>
+  <circle cx="114" cy="653" r="24" fill="#0F766E" opacity="0.18"/>
+  <text x="182" y="624" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#09090B">No. 04 Vetiver Dew</text>
+  <text x="182" y="646" font-family="Inter, sans-serif" font-size="12" fill="#52525B">Barrier-calming serum</text>
+  <text x="182" y="688" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F766E">৳2,450</text>
+  <rect x="425" y="582" width="350" height="142" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="443" y="600" width="96" height="106" rx="8" fill="#F4F4F5"/>
+  <circle cx="491" cy="653" r="24" fill="#18181B" opacity="0.12"/>
+  <text x="559" y="624" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#09090B">No. 01 Moringa Wash</text>
+  <text x="559" y="646" font-family="Inter, sans-serif" font-size="12" fill="#52525B">pH-balanced gel cleanser</text>
+  <text x="559" y="688" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F766E">৳1,750</text>
+  <rect x="802" y="582" width="350" height="142" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <rect x="820" y="600" width="96" height="106" rx="8" fill="#FFFBEB"/>
+  <circle cx="868" cy="653" r="24" fill="#B45309" opacity="0.16"/>
+  <text x="936" y="624" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#09090B">No. 07 Honey Veil</text>
+  <text x="936" y="646" font-family="Inter, sans-serif" font-size="12" fill="#52525B">Overnight recovery mask</text>
+  <text x="936" y="688" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="#0F766E">৳2,900</text>
+  <!-- Version badge -->
+  <rect x="1008" y="726" width="166" height="24" rx="12" fill="#0F766E"/>
+  <text x="1091" y="742" font-family="monospace" font-size="11" fill="#FFFFFF" text-anchor="middle">V2 • REFINED CONCEPT</text>
+</svg>
